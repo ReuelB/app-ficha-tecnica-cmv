@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Inter', sans-serif; }
+
+  :root {
+    --scrollbar-thumb: #F07C00;
+    --scrollbar-track: #1A1A1A;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+  ::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 3px; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-harlem-orange hover:bg-orange-500 text-white font-bold py-2 px-5 rounded-xl transition-all duration-200 active:scale-95 shadow-md;
+  }
+  .btn-yellow {
+    @apply bg-harlem-yellow hover:bg-yellow-400 text-harlem-dark font-bold py-2 px-5 rounded-xl transition-all duration-200 active:scale-95 shadow-md;
+  }
+  .btn-ghost {
+    @apply border-2 border-harlem-orange text-harlem-orange hover:bg-harlem-orange hover:text-white font-bold py-2 px-5 rounded-xl transition-all duration-200 active:scale-95;
+  }
+  .input-field {
+    @apply bg-harlem-darker border border-harlem-border rounded-lg px-3 py-2 text-white placeholder-gray-600 text-sm focus:border-harlem-orange focus:outline-none transition-colors w-full;
+  }
+  select.input-field option { background: #1A1A1A; }
+  .card {
+    @apply rounded-2xl overflow-hidden shadow-lg transition-all duration-200;
+  }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white !important; color: black !important; }
+  .print-area { page-break-inside: avoid; }
+}
