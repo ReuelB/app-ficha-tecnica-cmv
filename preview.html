@@ -293,7 +293,10 @@
   <div class="tab-pane" id="tab-recipe">
     <div class="recipe-toolbar">
       <span class="visual-label">Ingredientes e modo de preparo</span>
-      <button class="btn-primary" onclick="window.print()">🖨️ Imprimir</button>
+      <div style="display:flex;gap:8px">
+        <button class="btn-ghost" onclick="openModal(currentId)">✏️ Editar Receita</button>
+        <button class="btn-primary" onclick="window.print()">🖨️ Imprimir</button>
+      </div>
     </div>
     <div class="recipe-grid">
       <div class="panel">
@@ -316,7 +319,10 @@
   <div class="tab-pane" id="tab-cost">
     <div class="cost-toolbar">
       <span class="visual-label">Custo de mercadoria vendida (CMV)</span>
-      <button class="btn-primary" onclick="window.print()">🖨️ Imprimir</button>
+      <div style="display:flex;gap:8px">
+        <button class="btn-ghost" onclick="openModal(currentId)">✏️ Editar Receita</button>
+        <button class="btn-primary" onclick="window.print()">🖨️ Imprimir</button>
+      </div>
     </div>
     <div class="kpis" id="kpiArea"></div>
     <div id="cmvAlert"></div>
